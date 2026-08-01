@@ -15,8 +15,36 @@
                     <flux:sidebar.item icon="home" :href="route('dashboard')" :current="request()->routeIs('dashboard')" wire:navigate>
                         {{ __('Dashboard') }}
                     </flux:sidebar.item>
+
+                                                                                        
                 </flux:sidebar.group>
             </flux:sidebar.nav>
+            
+<flux:sidebar.item
+    icon="building-office"
+    :href="route('field.index')"
+    :current="request()->routeIs('field.index')"
+    wire:navigate
+>
+    {{ __('Lapangan') }}
+</flux:sidebar.item>
+
+<flux:navlist.item
+    icon="calendar-days"
+    :href="route('booking.index')"
+    :current="request()->routeIs('booking.index')"
+>
+    Booking
+</flux:navlist.item>
+
+<flux:sidebar.item
+    icon="credit-card"
+    :href="route('payment.index')"
+    :current="request()->routeIs('payment.index')"
+    wire:navigate
+>
+    Pembayaran
+</flux:sidebar.item>
 
             <flux:spacer />
 
